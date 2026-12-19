@@ -1,0 +1,54 @@
+Card Serial : 06
+Card Title  : Requirement Elicitation
+Sprint      : Sprint 2 - Requirement Engineering (26 Oct - 17 Nov 2026)
+Assigned To : Sifat
+Planned     : 26 Oct 2026 - 2 Nov 2026
+Branch      : feature/card-06-requirement-elicitation
+Status      : Done
+
+Description
+-----------
+Find out what each user group needs from SDRRCS, as input for the user
+stories (card 10) and the functional requirements and RTM (card 09).
+
+Work done
+---------
+Needs listed per user group:
+
+Citizen
+- Register and log in.
+- Report a flood, fire or cyclone with type, severity and description.
+- Give the location by GPS or by typing it.
+- Attach photos or a video.
+- Track the report and see status updates.
+- See nearby shelters and emergency assistance information.
+
+Rescue Team
+- See incidents assigned to the team, with severity and details.
+- See the incident on a map.
+- Accept an assignment, update its status and mark it completed.
+- See available resources.
+
+Volunteer / NGO
+- Register as a volunteer or an organization.
+- Register resources and update availability.
+- See, accept and report progress on assigned tasks.
+
+Government Authority
+- See all reported incidents, and verify or reject them with a reason.
+- Assign rescue teams and allocate resources.
+- See affected areas on a map.
+- Generate response reports and monitor volunteers.
+
+System Administrator
+- Manage accounts, roles and permissions.
+- Monitor system activity.
+
+Constraints noted
+- Some users have no smartphone or internet: hotline or SMS is needed.
+- Interface in Bangla and English.
+- Personal and location data must be protected.
+
+Output
+------
+List of needs per user group, used in report sections 3.2 and 3.3.
