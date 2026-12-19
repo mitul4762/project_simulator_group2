@@ -1,0 +1,19 @@
+Card Serial : 25
+Card Title  : Final Documentation Compilation
+Sprint      : Release Sprint - Delivery (23 Dec 2026 - 3 Jan 2027)
+Assigned To : Mahnaj
+Planned     : 23 Dec 2026 - 1 Jan 2027
+Branch      : feature/card-25-final-documentation-compilation
+Status      : To do
+
+Description
+-----------
+Combine all sections into the final project report and check formatting.
+
+Work done
+---------
+Not started. Update this file when the work is done.
+
+Output
+------
+Final project report.
