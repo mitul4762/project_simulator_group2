@@ -1,0 +1,19 @@
+Card Serial : 27
+Card Title  : Presentation Slide Preparation
+Sprint      : Release Sprint - Delivery (23 Dec 2026 - 3 Jan 2027)
+Assigned To : Sadia
+Planned     : 26 Dec 2026 - 31 Dec 2026
+Branch      : feature/card-27-presentation-slide-preparation
+Status      : To do
+
+Description
+-----------
+Prepare the slides for the final presentation.
+
+Work done
+---------
+Not started. Update this file when the work is done.
+
+Output
+------
+Presentation slides.

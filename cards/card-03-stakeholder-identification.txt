@@ -1,0 +1,25 @@
+Card Serial : 03
+Card Title  : Stakeholder Identification
+Sprint      : Sprint 1 - Project Initiation (4 Oct - 25 Oct 2026)
+Assigned To : Sadia
+Planned     : 12 Oct 2026 - 18 Oct 2026
+Branch      : feature/card-03-stakeholder-identification
+Status      : Done
+
+Description
+-----------
+Identify who uses SDRRCS and what each group does in it.
+
+Work done
+---------
+- Citizens: report emergencies, request help, find shelters and resources.
+- Rescue Teams: firefighters, medical teams and volunteers who respond and
+  need real-time information.
+- Government Authorities: monitor incidents, verify reports, allocate
+  resources and coordinate rescue operations.
+- Volunteers & NGOs: offer resources, manpower and assistance.
+- System Administrator: manages accounts, permissions and reliability.
+
+Output
+------
+Five user groups, used in report section 1.1.1.

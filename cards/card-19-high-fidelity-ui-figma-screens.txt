@@ -1,0 +1,27 @@
+Card Serial : 19
+Card Title  : High-Fidelity UI (Figma Screens)
+Sprint      : Sprint 4 - UI/UX Design & Validation (6 Dec - 22 Dec 2026)
+Assigned To : Sadia
+Planned     : 8 Dec 2026 - 12 Dec 2026
+Branch      : feature/card-19-high-fidelity-ui-figma-screens
+Status      : Done
+
+Description
+-----------
+Design the final screens of the Rescue Team module in Figma and link them
+as a clickable prototype.
+
+Work done
+---------
+Eight screens: Login, Create Account, My Assignments, Incident Details,
+Route to Incident, Update Status, Resources & Team, Profile.
+
+Sample data: flood incident in Sirajganj Sadar, Sirajganj.
+Severity and status are written as text as well as shown in colour.
+
+Prototype:
+https://www.figma.com/design/KWrMhDKbbwd4ZlvlizJg8s/software-project
+
+Output
+------
+Clickable Figma prototype, report section 4.2 (Figures 4 to 6).
