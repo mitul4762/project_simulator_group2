@@ -1,0 +1,29 @@
+Card Serial : 17
+Card Title  : Wireframe Design
+Sprint      : Sprint 4 - UI/UX Design & Validation (6 Dec - 22 Dec 2026)
+Assigned To : Mahnaj
+Planned     : 6 Dec 2026 - 9 Dec 2026
+Branch      : feature/card-17-wireframe-design
+Status      : Done
+
+Description
+-----------
+Draw the layout of the Rescue Team module screens before the Figma design.
+
+Work done
+---------
+Mobile frame: 440 x 956.
+
+Screens
+- Login
+- Create Account
+- My Assignments
+- Incident Details
+- Route to Incident
+- Update Status
+- Resources & Team
+- Profile
+
+Output
+------
+Wireframes of eight screens, used in report section 4.2.

@@ -1,0 +1,32 @@
+Card Serial : 13
+Card Title  : Use Case Diagram
+Sprint      : Sprint 3 - System Design (18 Nov - 5 Dec 2026)
+Assigned To : Sadia
+Planned     : 22 Nov 2026 - 27 Nov 2026
+Branch      : feature/card-13-use-case-diagram
+Status      : Done
+
+Description
+-----------
+Draw the UML use case diagram of SDRRCS from the user stories.
+
+Work done
+---------
+Actors: Citizen, Rescue Team, Volunteer / NGO, Government Authority,
+System Administrator. All actors use Log In.
+
+Include
+- Report Incident -> Select Disaster Type & Severity
+- Report Incident -> Share GPS / Manual Location
+- Verify / Reject Incident -> Record Verification Reason
+- Monitor System Activity -> Record Activity Log
+
+Extend
+- Report Incident <- Upload Photos / Videos
+- View Assigned Incidents <- View Incident on Map
+- Update Rescue Status <- Mark Operation Completed
+- View Affected Areas Map <- View Heatmap
+
+Output
+------
+Use case diagram, report section 4.1 (Figure 3).

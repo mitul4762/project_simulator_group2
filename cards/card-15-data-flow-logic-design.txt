@@ -1,0 +1,20 @@
+Card Serial : 15
+Card Title  : Data Flow & Logic Design
+Sprint      : Sprint 3 - System Design (18 Nov - 5 Dec 2026)
+Assigned To : Mitul
+Planned     : 28 Nov 2026 - 3 Dec 2026
+Branch      : feature/card-15-data-flow-logic-design
+Status      : Done
+
+Description
+-----------
+Describe how data moves through SDRRCS, from an incident report to a
+completed rescue operation.
+
+Work done
+---------
+TODO: write here what you did for this card.
+
+Output
+------
+TODO: name the diagram or document produced.

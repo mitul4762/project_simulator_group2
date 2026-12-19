@@ -1,0 +1,27 @@
+Card Serial : 24
+Card Title  : Issue Fixing & Refinement
+Sprint      : Sprint 4 - UI/UX Design & Validation (6 Dec - 22 Dec 2026)
+Assigned To : Mitul
+Planned     : 17 Dec 2026 - 22 Dec 2026
+Branch      : feature/card-24-issue-fixing-refinement
+Status      : In progress
+
+Description
+-----------
+Fix the problems found during testing and validation.
+
+Work done
+---------
+Issues found so far
+- TC_3: after Accept, the assignment still appears under New.
+- TC_5: after Mark Completed, the incident stays under New and the
+  Completed filter does not open.
+
+Cause: the prototype opens the correct screen but does not store the new
+status.
+
+TODO: write the fixes made, then change Status to Done.
+
+Output
+------
+Corrected prototype and repeated test cases.

@@ -1,0 +1,48 @@
+Card Serial : 16
+Card Title  : User Flow Design
+Sprint      : Sprint 3 - System Design (18 Nov - 5 Dec 2026)
+Assigned To : Sifat
+Planned     : 29 Nov 2026 - 4 Dec 2026
+Branch      : feature/card-16-user-flow-design
+Status      : Done
+
+Description
+-----------
+Define the path a rescue team member follows through the application, from
+login to the completion of a rescue operation (Scope 2). The wireframes
+(card 17) and the Figma screens (card 19) follow this flow.
+
+Work done
+---------
+Main flow
+
+  Login
+    | Log In
+    v
+  My Assignments ---- View on Map ----> Route to Incident
+    | Accept                               | I've Arrived
+    v                                      v
+  Incident Details -- Update Status --> Update Status
+    | Navigate                             | Mark Completed
+    v                                      v
+  Route to Incident                     My Assignments
+
+Other paths
+- Login -> Create Account -> Register -> My Assignments
+- Bottom menu -> Resources & Team (team members and equipment)
+- Bottom menu -> Profile -> Log Out -> Login
+
+Screen and requirement
+
+  Login              FR 1.2, 1.2.1
+  Create Account     FR 1.1, 1.1.1
+  My Assignments     FR 3.1, 3.1.2, 3.2
+  Incident Details   FR 3.1, 3.1.2
+  Route to Incident  FR 3.1.1
+  Update Status      FR 3.3, 3.3.1, 3.3.2
+  Resources & Team   FR 3.4
+  Profile            FR 1.2.2
+
+Output
+------
+User flow of the Rescue Team module, used in report section 4.2.

@@ -1,0 +1,22 @@
+Card Serial : 23
+Card Title  : System Validation
+Sprint      : Sprint 4 - UI/UX Design & Validation (6 Dec - 22 Dec 2026)
+Assigned To : Haider
+Planned     : 15 Dec 2026 - 20 Dec 2026
+Branch      : feature/card-23-system-validation
+Status      : In progress
+
+Description
+-----------
+Check the prototype against the requirements and the test cases.
+
+Work done
+---------
+Results so far: 5 test cases executed on the Figma prototype, 3 passed and
+2 failed (TC_3 and TC_5).
+
+TODO: write your own validation work, then change Status to Done.
+
+Output
+------
+Validation result, report section 6.2.

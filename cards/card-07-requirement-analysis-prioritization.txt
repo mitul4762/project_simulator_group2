@@ -1,0 +1,26 @@
+Card Serial : 07
+Card Title  : Requirement Analysis & Prioritization
+Sprint      : Sprint 2 - Requirement Engineering (26 Oct - 17 Nov 2026)
+Assigned To : Mahnaj
+Planned     : 1 Nov 2026 - 9 Nov 2026
+Branch      : feature/card-07-requirement-analysis-prioritization
+Status      : Done
+
+Description
+-----------
+Organise the elicited needs into scopes and decide what is built first.
+
+Work done
+---------
+Needs grouped into three scopes:
+- Scope 1: Incident Reporting & Management
+- Scope 2: Rescue & Resource Coordination
+- Scope 3: Monitoring & Decision Support
+
+The Rescue Team module (Scope 2) was selected for the prototype.
+
+TODO: add how the priority order was decided.
+
+Output
+------
+Scopes and features, used in report section 3.1.

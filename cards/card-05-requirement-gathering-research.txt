@@ -1,0 +1,27 @@
+Card Serial : 05
+Card Title  : Requirement Gathering & Research
+Sprint      : Sprint 1 - Project Initiation (4 Oct - 25 Oct 2026)
+Assigned To : Haider
+Planned     : 18 Oct 2026 - 25 Oct 2026
+Branch      : feature/card-05-requirement-gathering-research
+Status      : Done
+
+Description
+-----------
+Study the disaster response problem in Bangladesh and existing practice.
+
+Work done
+---------
+- Bangladesh is one of the most disaster-prone countries and often faces
+  floods, cyclones and fires.
+- Current practice is manual or uses phone calls, social media posts and
+  local announcements, with no central, real-time tracking.
+- There is no single system to monitor boats, medical aid, shelters and
+  volunteers.
+- Relevant law: Disaster Management Act 2012 and Digital Security Act 2018.
+
+TODO: add the sources you studied.(Haider)
+
+Output
+------
+Background to the problem, report section 1.1.

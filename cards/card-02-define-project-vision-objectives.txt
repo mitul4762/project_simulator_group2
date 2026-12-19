@@ -1,0 +1,29 @@
+Card Serial : 02
+Card Title  : Define Project Vision & Objectives
+Sprint      : Sprint 1 - Project Initiation (4 Oct - 25 Oct 2026)
+Assigned To : Mahnaj
+Planned     : 4 Oct 2026 - 11 Oct 2026
+Branch      : feature/card-02-define-project-vision-objectives
+Status      : Done
+
+Description
+-----------
+State the problem SDRRCS solves and what the project aims to achieve.
+
+Work done
+---------
+Problem: during floods, cyclones and fires there is no proper coordination
+between citizens, rescue teams and authorities. Reporting is manual or
+scattered over phone calls and social media, and resources are not tracked.
+
+Vision: one central platform for disaster response in Bangladesh.
+
+Objectives
+- Citizens report emergencies with location details.
+- Authorities monitor incidents and respond efficiently.
+- Resources are tracked and allocated by urgency and availability.
+- Communication improves and response time is reduced.
+
+Output
+------
+Project vision and objectives, used in report section 1.1.

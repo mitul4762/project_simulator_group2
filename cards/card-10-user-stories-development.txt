@@ -1,0 +1,26 @@
+Card Serial : 10
+Card Title  : User Stories Development
+Sprint      : Sprint 2 - Requirement Engineering (26 Oct - 17 Nov 2026)
+Assigned To : Sadia
+Planned     : 9 Nov 2026 - 17 Nov 2026
+Branch      : feature/card-10-user-stories-development
+Status      : Done
+
+Description
+-----------
+Write the user stories with acceptance criteria for every user group.
+
+Work done
+---------
+40 user stories written in the form: As a / I want to / So that /
+Acceptance criteria.
+
+- Citizen: 15
+- Rescue Team: 9
+- Volunteer / NGO: 6
+- Government Authority: 8
+- System Administrator: 2
+
+Output
+------
+User Story Table, report section 3.2.
