@@ -1,0 +1,24 @@
+Card Serial : 21
+Card Title  : Test Scenario Design
+Sprint      : Sprint 4 - UI/UX Design & Validation (6 Dec - 22 Dec 2026)
+Assigned To : Mahnaj
+Planned     : 12 Dec 2026 - 16 Dec 2026
+Branch      : feature/card-21-test-scenario-design
+Status      : Done
+
+Description
+-----------
+List the situations of the Rescue Team module that must be tested.
+
+Work done
+---------
+Scenarios
+- A rescue team member logs in with valid credentials.
+- Assigned incidents show their severity and details.
+- A rescue assignment is accepted.
+- The incident location and route are shown on the map.
+- A rescue operation is marked as completed.
+
+Output
+------
+Five scenarios, turned into test cases TC_1 to TC_5 (report section 6.2).
