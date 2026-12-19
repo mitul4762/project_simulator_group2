@@ -1,0 +1,24 @@
+Card Serial : 01
+Card Title  : Set up GitHub Repo & Trello Board
+Sprint      : Sprint 1 - Project Initiation (4 Oct - 25 Oct 2026)
+Assigned To : Sifat
+Planned     : 4 Oct 2026 - 8 Oct 2026
+Branch      : feature/card-01-repo-trello-setup
+Status      : Done
+
+Description
+-----------
+Prepare the shared workspace of Group 02 for the Smart Disaster Response &
+Resource Coordination System (SDRRCS).
+
+Work done
+---------
+- Central GitHub repository with main, stage and dev branches.
+- Branching and commit rules written in CONTRIBUTING.md.
+- cards/ folder: one text file per Trello card (serial, title, description).
+- cards/README.md lists the 29 cards of the board and their owners.
+- README.md describes the project, scopes, team and repository layout.
+
+Output
+------
+Repository and Trello board ready for all five members.
