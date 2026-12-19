@@ -1,0 +1,19 @@
+Card Serial : 29
+Card Title  : Final Submission & Presentation
+Sprint      : Release Sprint - Delivery (23 Dec 2026 - 3 Jan 2027)
+Assigned To : Mitul
+Planned     : 2 Jan 2027 - 3 Jan 2027
+Branch      : feature/card-29-final-submission-presentation
+Status      : To do
+
+Description
+-----------
+Submit the final report and present the project.
+
+Work done
+---------
+Not started. Update this file when the work is done.
+
+Output
+------
+Submitted report and presentation.
