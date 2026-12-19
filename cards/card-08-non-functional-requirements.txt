@@ -1,0 +1,30 @@
+Card Serial : 08
+Card Title  : Non-Functional Requirements
+Sprint      : Sprint 2 - Requirement Engineering (26 Oct - 17 Nov 2026)
+Assigned To : Mitul
+Planned     : 3 Nov 2026 - 10 Nov 2026
+Branch      : feature/card-08-non-functional-requirements
+Status      : Done
+
+Description
+-----------
+Define the quality requirements of SDRRCS.
+
+Work done
+---------
+Ten categories:
+1. Usability
+2. Security (authentication, role-based access, password hashing, HTTPS,
+   logging)
+3. Performance
+4. Availability and Reliability (backups, recovery, hotline or SMS)
+5. Privacy
+6. Data Integrity
+7. Scalability
+8. Compatibility (desktop and mobile browsers)
+9. Maintainability
+10. Accessibility and Language (Bangla and English)
+
+Output
+------
+Non-functional requirements, report section 3.3.2.

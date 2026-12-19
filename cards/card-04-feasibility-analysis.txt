@@ -1,0 +1,19 @@
+Card Serial : 04
+Card Title  : Feasibility Analysis
+Sprint      : Sprint 1 - Project Initiation (4 Oct - 25 Oct 2026)
+Assigned To : Mitul
+Planned     : 15 Oct 2026 - 25 Oct 2026
+Branch      : feature/card-04-feasibility-analysis
+Status      : Done
+
+Description
+-----------
+Check whether SDRRCS can be built by five members within the semester.
+
+Work done
+---------
+TODO: write here what you did for this card.
+
+Output
+------
+TODO: name the document or section produced.

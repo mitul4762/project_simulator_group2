@@ -1,0 +1,47 @@
+Card Serial : 18
+Card Title  : Risk Analysis Table
+Sprint      : Sprint 4 - UI/UX Design & Validation (6 Dec - 22 Dec 2026)
+Assigned To : Sifat
+Planned     : 6 Dec 2026 - 10 Dec 2026
+Branch      : feature/card-18-risk-analysis-table
+Status      : Done
+
+Description
+-----------
+Identify the project risks with the risk checklist, estimate probability and
+impact, and write the mitigation for each risk.
+
+Work done
+---------
+Impact: 1 Catastrophic, 2 Critical, 3 Marginal, 4 Negligible
+Category: PS Product size, BU Business impact, CU Customer characteristics,
+PR Process definition, DE Development environment, TE Technology to be built,
+ST Staff size and experience
+
+No.  Cat  Prob  Imp  Risk
+R1   TE   30%   1    Wrong or missing GPS location sends a team to the wrong place
+R2   TE   30%   1    Internet or server fails during a disaster
+R3   TE   20%   1    Personal or location data is accessed without permission
+R4   CU   50%   2    False or duplicate reports waste rescue resources
+R5   CU   50%   2    Requirements change after feedback from users
+R6   BU   50%   2    Delivery deadline becomes tight due to exams and other courses
+R7   PS   40%   2    Project scope is too large for five members
+R8   ST   40%   2    Team has little experience with maps and real-time updates
+R9   PR   30%   2    Modules do not work together when they are joined
+R10  DE   20%   3    Work is lost or conflicts occur in shared files
+
+Mitigation
+R1   Allow manual address entry; ask the user to confirm the map pin
+R2   Provide hotline and SMS reporting; keep regular database backups
+R3   Role-based access, HTTPS and password hashing; log sensitive actions
+R4   Authority verifies every report; duplicate report detection
+R5   Keep an ordered Product Backlog; review with users after every sprint
+R6   Finish high-priority features first; keep time for issue fixing in Sprint 4
+R7   Separate the basic version from optional features; divide work by scope
+R8   Learn the tools early with small examples; pair members on difficult tasks
+R9   Integrate and test inside every sprint; use branches and code review
+R10  Use Git with small, regular commits; keep a backup of report and designs
+
+Output
+------
+Risk table and mitigation, used in report section 7.
