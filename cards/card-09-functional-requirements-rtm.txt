@@ -1,0 +1,28 @@
+Card Serial : 09
+Card Title  : Functional Requirements & RTM
+Sprint      : Sprint 2 - Requirement Engineering (26 Oct - 17 Nov 2026)
+Assigned To : Haider
+Planned     : 6 Nov 2026 - 14 Nov 2026
+Branch      : feature/card-09-functional-requirements-rtm
+Status      : Done
+
+Description
+-----------
+Break the features into numbered functional requirements and trace each
+one to a user story.
+
+Work done
+---------
+Six groups:
+1.0 User account and access management
+2.0 Incident reporting and tracking
+3.0 Rescue team coordination
+4.0 Volunteer and NGO coordination
+5.0 Authority incident and resource management
+6.0 System activity monitoring
+
+Every requirement has a reference to its user story.
+
+Output
+------
+Requirements Traceability Matrix, report section 3.3.1.

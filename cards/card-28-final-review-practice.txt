@@ -1,0 +1,19 @@
+Card Serial : 28
+Card Title  : Final Review & Practice
+Sprint      : Release Sprint - Delivery (23 Dec 2026 - 3 Jan 2027)
+Assigned To : Haider
+Planned     : 30 Dec 2026 - 2 Jan 2027
+Branch      : feature/card-28-final-review-practice
+Status      : To do
+
+Description
+-----------
+Review the final report and practise the presentation.
+
+Work done
+---------
+Not started. Update this file when the work is done.
+
+Output
+------
+Reviewed report and rehearsed presentation.
