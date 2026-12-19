@@ -1,0 +1,29 @@
+Card Serial : 12
+Card Title  : Test Plan & Testing Levels
+Sprint      : Sprint 3 - System Design (18 Nov - 5 Dec 2026)
+Assigned To : Mitul
+Planned     : 18 Nov 2026 - 24 Nov 2026
+Branch      : feature/card-12-test-plan-testing-levels
+Status      : Done
+
+Description
+-----------
+Plan how the Rescue Team module is tested, from small parts to the whole
+system.
+
+Work done
+---------
+- Unit testing (white-box): single functions such as checking login
+  details and changing a task status.
+- Integration testing (bottom-up): login with assignments, assignments
+  with the map, status updates with the authority dashboard.
+- System testing (black-box): the complete rescue flow.
+- Acceptance testing (black-box): against the user story acceptance
+  criteria.
+
+A smoke test is done after every change. Failed cases are fixed and
+tested again (regression testing).
+
+Output
+------
+Testing levels, report section 6.1.
