@@ -12,3 +12,4 @@ authorities can identify support we can provide.
 Acceptance criteria
 -------------------
 Resource type, quantity and availability are stored.
+ 
