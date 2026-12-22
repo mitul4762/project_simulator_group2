@@ -12,3 +12,4 @@ that I can evaluate response activities.
 Acceptance criteria
 -------------------
 Reports can be filtered by date, status or disaster type.
+
