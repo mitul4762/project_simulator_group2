@@ -1,0 +1,14 @@
+Card Serial : F37
+Card Title  : Generate disaster response reports
+Module      : Government Authority
+Assigned To : Mahnaj
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Government Authority, I want to generate disaster response reports so
+that I can evaluate response activities.
+
+Acceptance criteria
+-------------------
+Reports can be filtered by date, status or disaster type.

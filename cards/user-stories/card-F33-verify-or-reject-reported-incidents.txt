@@ -1,0 +1,14 @@
+Card Serial : F33
+Card Title  : Verify or reject reported incidents
+Module      : Government Authority
+Assigned To : Mahnaj
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Government Authority, I want to verify or reject reported incidents so
+that I can review reports before dispatching resources.
+
+Acceptance criteria
+-------------------
+Reports can be verified or rejected with a recorded reason.
