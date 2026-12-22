@@ -1,0 +1,14 @@
+Card Serial : F35
+Card Title  : Allocate resources to rescue operations
+Module      : Government Authority
+Assigned To : Mahnaj
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Government Authority, I want to allocate resources to rescue operations
+so that supplies and equipment reach affected areas.
+
+Acceptance criteria
+-------------------
+Available resources can be allocated and recorded.

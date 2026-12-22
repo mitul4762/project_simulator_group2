@@ -1,0 +1,14 @@
+Card Serial : F3
+Card Title  : Report a flood incident
+Module      : Citizen
+Assigned To : Haider
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to report a flood incident so that rescue teams can
+identify flood-affected areas.
+
+Acceptance criteria
+-------------------
+The report is saved with type, description, severity and location.

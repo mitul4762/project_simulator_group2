@@ -1,0 +1,14 @@
+Card Serial : F9
+Card Title  : Enter my location manually
+Module      : Citizen
+Assigned To : Haider
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to enter my location manually so that I can report an
+emergency without GPS.
+
+Acceptance criteria
+-------------------
+A manually entered address or landmark is accepted and saved.

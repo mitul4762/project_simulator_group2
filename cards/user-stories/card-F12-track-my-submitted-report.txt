@@ -1,0 +1,14 @@
+Card Serial : F12
+Card Title  : Track my submitted report
+Module      : Citizen
+Assigned To : Haider
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to track my submitted report so that I can know the
+current progress of my request.
+
+Acceptance criteria
+-------------------
+The latest status of my report is displayed.

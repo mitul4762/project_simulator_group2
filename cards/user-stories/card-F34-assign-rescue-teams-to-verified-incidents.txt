@@ -1,0 +1,14 @@
+Card Serial : F34
+Card Title  : Assign rescue teams to verified incidents
+Module      : Government Authority
+Assigned To : Mahnaj
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Government Authority, I want to assign rescue teams to verified
+incidents so that emergencies can be handled by suitable teams.
+
+Acceptance criteria
+-------------------
+An available team can be selected and assigned.

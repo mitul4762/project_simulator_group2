@@ -1,0 +1,14 @@
+Card Serial : F25
+Card Title  : Register as a volunteer or organization
+Module      : Volunteer / NGO
+Assigned To : Mitul
+Trello List : Done (22 Dec 2026)
+
+Description
+-----------
+As a Volunteer / NGO, I want to register as a volunteer or organization so
+that I can participate in disaster response.
+
+Acceptance criteria
+-------------------
+Submitted volunteer or organization details are saved.

@@ -1,0 +1,14 @@
+Card Serial : F8
+Card Title  : Share my GPS location
+Module      : Citizen
+Assigned To : Haider
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to share my GPS location so that rescue teams can find
+the emergency location.
+
+Acceptance criteria
+-------------------
+Available GPS coordinates are attached to the report.
