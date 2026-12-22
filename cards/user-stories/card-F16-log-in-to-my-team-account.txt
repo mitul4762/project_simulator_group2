@@ -1,0 +1,14 @@
+Card Serial : F16
+Card Title  : Log in to my team account
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : Done (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to log in to my team account so that I can access
+assigned rescue operations.
+
+Acceptance criteria
+-------------------
+Only authenticated and authorized team members can log in.

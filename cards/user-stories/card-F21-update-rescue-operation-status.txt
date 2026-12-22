@@ -1,0 +1,14 @@
+Card Serial : F21
+Card Title  : Update rescue operation status
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to update rescue operation status so that
+authorities can monitor our progress.
+
+Acceptance criteria
+-------------------
+Authorized team members can update task status.

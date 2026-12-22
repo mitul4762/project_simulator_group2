@@ -1,0 +1,14 @@
+Card Serial : F18
+Card Title  : View incident locations on a map
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to view incident locations on a map so that I can
+navigate to affected areas.
+
+Acceptance criteria
+-------------------
+Incident locations are mapped when coordinates are available.
