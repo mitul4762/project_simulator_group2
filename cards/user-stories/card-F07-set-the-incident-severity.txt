@@ -1,0 +1,14 @@
+Card Serial : F7
+Card Title  : Set the incident severity
+Module      : Citizen
+Assigned To : Haider
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to set the incident severity so that rescue teams can
+prioritize urgent emergencies.
+
+Acceptance criteria
+-------------------
+Low, Medium, High and Critical options are available.

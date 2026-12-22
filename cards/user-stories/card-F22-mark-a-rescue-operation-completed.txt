@@ -1,0 +1,14 @@
+Card Serial : F22
+Card Title  : Mark a rescue operation completed
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to mark a rescue operation completed so that
+authorities know the task is completed.
+
+Acceptance criteria
+-------------------
+Completed status and completion time are saved.

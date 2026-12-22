@@ -1,0 +1,14 @@
+Card Serial : F32
+Card Title  : View all reported incidents
+Module      : Government Authority
+Assigned To : Mahnaj
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Government Authority, I want to view all reported incidents so that I
+can monitor emergencies across affected areas.
+
+Acceptance criteria
+-------------------
+Incident records appear with status and severity.

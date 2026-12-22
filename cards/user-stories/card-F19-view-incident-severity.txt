@@ -1,0 +1,14 @@
+Card Serial : F19
+Card Title  : View incident severity
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to view incident severity so that I can prioritize
+urgent rescue operations.
+
+Acceptance criteria
+-------------------
+Each assigned incident displays its severity.

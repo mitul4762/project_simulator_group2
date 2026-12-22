@@ -1,0 +1,14 @@
+Card Serial : F24
+Card Title  : View assignment information
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to view assignment information so that I can
+understand my rescue task.
+
+Acceptance criteria
+-------------------
+Assignment details include incident location, priority and resources.

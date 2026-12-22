@@ -1,0 +1,14 @@
+Card Serial : F6
+Card Title  : Select the type of disaster
+Module      : Citizen
+Assigned To : Haider
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to select the type of disaster so that authorities can
+understand the nature of the emergency.
+
+Acceptance criteria
+-------------------
+Available disaster categories are displayed for selection.

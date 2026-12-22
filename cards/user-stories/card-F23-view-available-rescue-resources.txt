@@ -1,0 +1,14 @@
+Card Serial : F23
+Card Title  : View available rescue resources
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to view available rescue resources so that I can
+identify resources needed for operations.
+
+Acceptance criteria
+-------------------
+Available resources and their status are displayed.

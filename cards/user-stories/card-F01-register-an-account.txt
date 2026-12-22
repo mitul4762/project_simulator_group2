@@ -1,0 +1,14 @@
+Card Serial : F1
+Card Title  : Register an account
+Module      : Citizen
+Assigned To : Haider
+Trello List : Done (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to register an account so that I can access the
+disaster response system.
+
+Acceptance criteria
+-------------------
+Valid details are accepted and an account is created.
