@@ -1,0 +1,14 @@
+Card Serial : F10
+Card Title  : Upload incident photographs
+Module      : Citizen
+Assigned To : Haider
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to upload incident photographs so that authorities can
+understand the situation better.
+
+Acceptance criteria
+-------------------
+Supported image files are uploaded and linked to the report.

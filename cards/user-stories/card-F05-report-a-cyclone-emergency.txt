@@ -1,0 +1,14 @@
+Card Serial : F5
+Card Title  : Report a cyclone emergency
+Module      : Citizen
+Assigned To : Haider
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to report a cyclone emergency so that authorities can
+identify people needing assistance.
+
+Acceptance criteria
+-------------------
+The report is stored with severity and affected location.

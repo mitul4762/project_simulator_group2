@@ -1,0 +1,14 @@
+Card Serial : F14
+Card Title  : View nearby emergency shelters
+Module      : Citizen
+Assigned To : Haider
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to view nearby emergency shelters so that I can find a
+safer place during a disaster.
+
+Acceptance criteria
+-------------------
+Available shelter names and locations are displayed.

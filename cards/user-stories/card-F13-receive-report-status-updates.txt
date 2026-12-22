@@ -1,0 +1,14 @@
+Card Serial : F13
+Card Title  : Receive report status updates
+Module      : Citizen
+Assigned To : Haider
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Citizen, I want to receive report status updates so that I know whether
+my emergency is being handled.
+
+Acceptance criteria
+-------------------
+Changed status is reflected in the report view.
