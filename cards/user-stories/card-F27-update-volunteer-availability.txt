@@ -1,0 +1,14 @@
+Card Serial : F27
+Card Title  : Update volunteer availability
+Module      : Volunteer / NGO
+Assigned To : Mitul
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Volunteer / NGO, I want to update volunteer availability so that
+authorities can assign tasks based on capacity.
+
+Acceptance criteria
+-------------------
+Updated availability is saved and displayed to coordinators.

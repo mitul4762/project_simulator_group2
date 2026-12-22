@@ -1,0 +1,14 @@
+Card Serial : F26
+Card Title  : Register available resources
+Module      : Volunteer / NGO
+Assigned To : Mitul
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Volunteer / NGO, I want to register available resources so that
+authorities can identify support we can provide.
+
+Acceptance criteria
+-------------------
+Resource type, quantity and availability are stored.
