@@ -12,3 +12,4 @@ that I can review reports before dispatching resources.
 Acceptance criteria
 -------------------
 Reports can be verified or rejected with a recorded reason.
+
