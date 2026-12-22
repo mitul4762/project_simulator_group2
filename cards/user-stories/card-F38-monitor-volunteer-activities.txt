@@ -12,3 +12,4 @@ can coordinate volunteer support.
 Acceptance criteria
 -------------------
 Volunteer availability, assignments and progress are displayed.
+
