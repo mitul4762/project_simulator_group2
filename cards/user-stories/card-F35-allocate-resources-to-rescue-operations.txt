@@ -12,3 +12,4 @@ so that supplies and equipment reach affected areas.
 Acceptance criteria
 -------------------
 Available resources can be allocated and recorded.
+
