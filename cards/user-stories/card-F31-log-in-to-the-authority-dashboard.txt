@@ -12,3 +12,4 @@ that I can manage disaster response activities.
 Acceptance criteria
 -------------------
 Only authorized officials can access the dashboard.
+
