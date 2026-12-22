@@ -12,3 +12,4 @@ can identify locations needing urgent attention.
 Acceptance criteria
 -------------------
 Incident locations are displayed using available location data.
+
