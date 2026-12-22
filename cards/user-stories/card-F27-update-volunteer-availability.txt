@@ -12,3 +12,4 @@ authorities can assign tasks based on capacity.
 Acceptance criteria
 -------------------
 Updated availability is saved and displayed to coordinators.
+ 
