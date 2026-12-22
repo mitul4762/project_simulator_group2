@@ -12,3 +12,4 @@ authorities can monitor our activities.
 Acceptance criteria
 -------------------
 Progress updates are saved and displayed.
+ 
