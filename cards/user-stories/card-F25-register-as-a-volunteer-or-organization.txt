@@ -12,3 +12,4 @@ that I can participate in disaster response.
 Acceptance criteria
 -------------------
 Submitted volunteer or organization details are saved.
+ 
