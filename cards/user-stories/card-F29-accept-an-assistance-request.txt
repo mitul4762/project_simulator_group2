@@ -12,3 +12,4 @@ authorities know we are ready to help.
 Acceptance criteria
 -------------------
 Accepted assignment is recorded and status is updated.
+ 
