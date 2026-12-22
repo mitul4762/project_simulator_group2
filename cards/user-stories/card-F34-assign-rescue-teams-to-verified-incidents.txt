@@ -12,3 +12,4 @@ incidents so that emergencies can be handled by suitable teams.
 Acceptance criteria
 -------------------
 An available team can be selected and assigned.
+
