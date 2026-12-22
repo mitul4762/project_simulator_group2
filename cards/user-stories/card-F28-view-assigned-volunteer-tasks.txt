@@ -12,3 +12,4 @@ understand where assistance is required.
 Acceptance criteria
 -------------------
 Assigned tasks are displayed in the volunteer panel.
+ 
