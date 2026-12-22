@@ -12,3 +12,4 @@ can monitor emergencies across affected areas.
 Acceptance criteria
 -------------------
 Incident records appear with status and severity.
+
