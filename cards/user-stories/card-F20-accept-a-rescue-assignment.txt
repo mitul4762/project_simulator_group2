@@ -1,0 +1,14 @@
+Card Serial : F20
+Card Title  : Accept a rescue assignment
+Module      : Rescue Team
+Assigned To : Sifat
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a Rescue Team, I want to accept a rescue assignment so that authorities
+know that my team is responding.
+
+Acceptance criteria
+-------------------
+Assignment status changes to Accepted.

@@ -7,6 +7,7 @@
 - Card 06: needs of the five user groups.
 - Card 16: user flow of the Rescue Team module.
 - Card 18: risk table R1 – R10 with mitigation.
+- Trello card files for the 40 user stories (F1 – F40).
 
 ### Fixed
 - Heading typo in PROJECT_FEATURES.md.

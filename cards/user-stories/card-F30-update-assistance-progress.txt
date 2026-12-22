@@ -1,0 +1,14 @@
+Card Serial : F30
+Card Title  : Update assistance progress
+Module      : Volunteer / NGO
+Assigned To : Mitul
+Trello List : To Do (22 Dec 2026)
+
+Description
+-----------
+As a Volunteer / NGO, I want to update assistance progress so that
+authorities can monitor our activities.
+
+Acceptance criteria
+-------------------
+Progress updates are saved and displayed.

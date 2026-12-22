@@ -1,0 +1,14 @@
+Card Serial : F40
+Card Title  : Monitor system activity
+Module      : System Administrator
+Assigned To : Sadiya
+Trello List : In Progress (22 Dec 2026)
+
+Description
+-----------
+As a System Administrator, I want to monitor system activity so that I can
+maintain system reliability and security.
+
+Acceptance criteria
+-------------------
+Important activities are recorded with user and timestamp.

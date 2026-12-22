@@ -1,0 +1,14 @@
+Card Serial : F31
+Card Title  : Log in to the authority dashboard
+Module      : Government Authority
+Assigned To : Mahnaj
+Trello List : Done (22 Dec 2026)
+
+Description
+-----------
+As a Government Authority, I want to log in to the authority dashboard so
+that I can manage disaster response activities.
+
+Acceptance criteria
+-------------------
+Only authorized officials can access the dashboard.
