@@ -9,6 +9,6 @@ Description
 As a System Administrator, I want to monitor system activity so that I can
 maintain system reliability and security.
 
-Acceptance criteria
+Acceptance criteria 
 -------------------
 Important activities are recorded with user and timestamp.
